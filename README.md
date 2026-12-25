@@ -51,7 +51,6 @@ Delete `data/calphad_composition_grid.csv` and the files in `results/` to force 
 | `figures/` | 300-dpi PNG and vector PDF of every figure (main `Fig01–Fig13`, supplementary `FigS_*`) |
 | `animations/` | `Anim1–Anim5` GIFs |
 | `tables/` | CSV version of every table |
-| `docs/` | Main manuscript, supplementary material and figure briefs (Word), plus the scripts that build them from `results/` and `tables/` |
 | `tests/` | Unit tests for the physics helpers |
 
 ## Design decisions worth knowing
