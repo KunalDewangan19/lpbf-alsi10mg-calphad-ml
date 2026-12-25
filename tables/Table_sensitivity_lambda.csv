@@ -1,0 +1,6 @@
+Perturbation,"lambda change, first setting (%)","lambda change, second setting (%)"
+Absorptivity η: 0.30 / 0.50,-8.8,7.4
+Conductivity k: −20% / +20%,7.4,-5.7
+Platform T0: 308 / 473 K,0.0,26.4
+Spacing law: Takata / Leis,-23.0,17.8
+Mushy range: TS = 831 K (lit.) vs Scheil,-0.2,0.0

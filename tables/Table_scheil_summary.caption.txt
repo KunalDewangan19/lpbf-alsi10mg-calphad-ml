@@ -1,0 +1,1 @@
+CALPHAD (Scheil–Gulliver) solidification descriptors of the eight Al–Si–Mg alloys.

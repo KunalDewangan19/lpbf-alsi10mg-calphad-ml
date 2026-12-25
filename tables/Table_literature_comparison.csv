@@ -1,0 +1,7 @@
+key,Quantity,Unit,Reference,Computed,Abs_error,Rel_error_pct,Source,Kind
+Tm_Al,Pure Al melting point,K,933.47,933.5,0.03,0.0,SGTE unary data [Dinsdale 1991],anchor
+Lf_Al,Pure Al latent heat,kJ/kg,396.97,397.45,0.48,0.12,SGTE unary data [Dinsdale 1991],anchor
+TE_AlSi,Al-Si eutectic temperature,K,850.15,850.3,0.15,0.02,Murray and McAlister 1984,anchor
+TL_10,AlSi10Mg liquidus,K,867.0,867.0,0.0,0.0,Mukherjee et al. 2018,check
+TS_10,AlSi10Mg solidus (equilibrium),K,831.0,838.75,7.75,0.93,Mukherjee et al. 2018,check
+Lf_10,AlSi10Mg latent heat,kJ/kg,423.0,473.98,50.98,12.05,Mukherjee et al. 2018,check

@@ -1,0 +1,6 @@
+Target,Feature set,R2 hold-out,R2 95% CI,RMSE,RMSE 95% CI,MAE,R2 extrapolation,RMSE extrapolation,R2 default XGB,CV R2 (tuning)
+Cell spacing λ (µm),raw + physics,0.9985,0.9979-0.9990,0.003267,0.00274-0.00401,0.002278,0.9935,0.007444,0.9979,0.9983
+Melt-pool width W (µm),raw + physics,0.9984,0.9981-0.9987,2.406,2.16-2.72,1.759,0.9853,8.053,0.9975,0.9982
+Lack-of-fusion area (%),raw + physics,0.9526,0.9290-0.9686,2.019,1.65-2.37,0.7171,0.8805,3.442,0.952,0.9529
+Kou index (K),raw,0.9994,0.9993-0.9995,7.565,6.76-8.35,4.764,0.9991,9.699,0.999,0.9992
+log$_{10}$ cooling rate (K/s),raw + physics,0.9989,0.9987-0.9991,0.0086,0.00779-0.00957,0.006414,0.9912,0.02681,0.9986,0.9984

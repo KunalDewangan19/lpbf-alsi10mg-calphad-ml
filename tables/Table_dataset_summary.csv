@@ -1,0 +1,16 @@
+Variable,Role,Min,Median,Mean,Max,SD
+Si (wt.%),input,0.5039,7.252,7.25,14.0,3.898
+Mg (wt.%),input,0.1001,0.5501,0.55,0.9997,0.2598
+Laser power P (W),input,100.0,250.0,250.0,399.9,86.62
+Scan speed v (mm/s),input,400.5,1200.0,1200.0,2000.0,462.0
+Hatch spacing h (um),input,50.03,115.0,115.0,180.0,37.53
+Layer thickness t (um),input,20.0,50.0,50.0,79.99,17.32
+Platform temperature T0 (K),input,308.2,390.7,390.7,473.1,47.64
+VED (J/mm3),derived,4.549,40.96,57.03,529.8,51.85
+T_L (K),derived,850.2,885.3,886.2,929.0,23.47
+"T_S,Scheil (K)",derived,828.0,828.0,828.0,828.0,2.35e-13
+Mushy-zone cooling rate (K/s),target,336400.0,1823000.0,2142000.0,9767000.0,1337000.0
+Cell spacing lambda (um),target,0.2493,0.4266,0.4373,0.7326,0.0859
+Melt-pool width W (um),target,90.41,202.2,208.5,409.9,60.33
+Lack-of-fusion area (%),target,0.0,0.0,3.271,72.49,9.077
+Kou index (K),target,30.46,246.4,353.6,1357.0,318.8
